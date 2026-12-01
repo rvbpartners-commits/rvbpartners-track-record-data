@@ -48,9 +48,9 @@
       "weight": 0.3239
     }
   ],
-  "chain_head": "f3a71e6c0a026c84dcafd0f8d05e5d0b68948c0128766af40aeeec87dfd4e447",
+  "chain_head": "6193f9e44e0b7b47e9c933598185d585a4777f54fc786689ac46d7225a68b8fa",
   "currency": "USD",
-  "desk_manifest_hash": "8f026117a72525ec0459364c5ab419a71ed9f228da73e69a737c0ef0313ebd42",
+  "desk_manifest_hash": "ac6df4a24f28267818beaaf0a2dd7ce29bce615754b7b3f27008d0c1405c3385",
   "detail_lag_days": 0,
   "detail_sessions": [
     "2026-10-16",
@@ -80,7 +80,8 @@
     "2026-11-20",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-11-27"
   ],
   "inception": "2026-10-16",
   "inception_anchored_to_funded_capital": false,
@@ -90,8 +91,8 @@
   "intraday_pre_trading_sessions": [],
   "intraday_resolution": "5 minutes (broker equity)",
   "intraday_sessions_rejected": [],
-  "last_session": "2026-11-27",
-  "latest_detail_session": "2026-11-25",
+  "last_session": "2026-11-30",
+  "latest_detail_session": "2026-11-27",
   "live": {
     "adj_factor": 1.0,
     "at": "2026-11-30T21:00:00+00:00",
@@ -103,7 +104,7 @@
   },
   "min_sessions_for_annualised": 60,
   "portfolio_derivation": null,
-  "published_at": "2026-12-01T00:30:03+00:00",
+  "published_at": "2026-12-01T00:35:02+00:00",
   "record_base_session": "2026-10-16",
   "record_start": "2026-10-19",
   "record_start_anchored": true,
@@ -111,5 +112,5 @@
     "label": "16:00 America/New_York",
     "note": "the desk marks after the close, so a session appears on the curve once it has closed and been marked"
   },
-  "sessions": 30
+  "sessions": 31
 }
