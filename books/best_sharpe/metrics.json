@@ -1,12 +1,12 @@
 {
   "annualised_basis": 252,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "book": "best_sharpe",
   "computed_by": "rvb.metrics.compute_core_metrics",
   "insufficient_history": {
-    "have": 30,
-    "label_en": "insufficient history — 30/60",
-    "label_fr": "historique insuffisant — 30/60",
+    "have": 31,
+    "label_en": "insufficient history — 31/60",
+    "label_fr": "historique insuffisant — 31/60",
     "need": 60,
     "suppressed": [
       "sharpe",
@@ -26,7 +26,7 @@
       "win_rate"
     ]
   },
-  "published_at": "2026-12-01T23:05:03+00:00",
+  "published_at": "2026-12-01T23:20:03+00:00",
   "risk_free_annual": 0.04267333333333334,
   "risk_free_source": "FRED DGS3MO",
   "sharpe_convention": "excess of risk_free_annual (see risk_free_source)",
@@ -35,12 +35,12 @@
     "cagr": null,
     "calmar": null,
     "calmar_gross": null,
-    "cumulative_return": 0.005041459512142854,
+    "cumulative_return": 0.004349577033144758,
     "ev_excess_annual": null,
     "kurtosis": null,
     "max_drawdown": null,
-    "n_obs": 30,
-    "negative_days": 13,
+    "n_obs": 31,
+    "negative_days": 14,
     "positive_days": 17,
     "sharpe": null,
     "sharpe_autocorr_adj": null,
