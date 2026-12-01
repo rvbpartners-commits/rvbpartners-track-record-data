@@ -46,9 +46,9 @@
       "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": -0.018578132642216305,
-        "equity": 962756.99,
+        "at": "2026-12-01T14:35:00+00:00",
+        "cumulative_return": -0.01864007059050443,
+        "equity": 962696.23,
         "marked": false,
         "session_date": "2026-12-01",
         "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
@@ -120,9 +120,9 @@
       "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": -0.017585787619317506,
-        "equity": 96334.29,
+        "at": "2026-12-01T14:35:00+00:00",
+        "cumulative_return": -0.01746494167321966,
+        "equity": 96346.14,
         "marked": false,
         "session_date": "2026-12-01",
         "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
@@ -187,9 +187,9 @@
       "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": -0.003048041267528445,
-        "equity": 987806.4,
+        "at": "2026-12-01T14:35:00+00:00",
+        "cumulative_return": -0.002727379671968344,
+        "equity": 988124.12,
         "marked": false,
         "session_date": "2026-12-01",
         "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
@@ -254,9 +254,9 @@
       "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": -0.001829883884283512,
-        "equity": 98890.57,
+        "at": "2026-12-01T14:35:00+00:00",
+        "cumulative_return": -0.0015137497166198832,
+        "equity": 98921.89,
         "marked": false,
         "session_date": "2026-12-01",
         "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
@@ -321,9 +321,9 @@
       "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": 0.010966081967292096,
-        "equity": 1007578.83,
+        "at": "2026-12-01T14:35:00+00:00",
+        "cumulative_return": 0.011028290397258944,
+        "equity": 1007640.83,
         "marked": false,
         "session_date": "2026-12-01",
         "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
@@ -386,15 +386,7 @@
       "label": "RVB-SR-STAB",
       "last_session": "2026-11-30",
       "latest_detail_session": "2026-11-27",
-      "live": {
-        "adj_factor": 1.0,
-        "at": "2026-12-01T14:30:00+00:00",
-        "cumulative_return": 0.0051901508903751115,
-        "equity": 993215.2,
-        "marked": false,
-        "session_date": "2026-12-01",
-        "source": "alpaca portfolio history, 5-minute — the latest reading, not an after-close mark: it is not chained evidence and can still move"
-      },
+      "live": null,
       "paths": {
         "analytics": "books/best_sharpe/analytics.json",
         "attributed": "books/best_sharpe/attributed.csv",
@@ -564,7 +556,7 @@
     }
   ],
   "min_sessions_for_annualised": 60,
-  "published_at": "2026-12-01T14:30:03+00:00",
+  "published_at": "2026-12-01T14:35:03+00:00",
   "publisher": "RVB Partners live track record",
   "schema": "rvb.track-record.index/1"
 }
