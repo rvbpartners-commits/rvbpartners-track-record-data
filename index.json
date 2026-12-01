@@ -246,12 +246,12 @@
           "weight": 0.81868
         }
       ],
-      "cumulative_return": 0.0006108697262783291,
+      "cumulative_return": -0.001430274953956756,
       "inception": "2026-10-16",
       "initial_capital": 99071.86,
       "label": "RVB-BLEND-100K",
-      "last_session": "2026-11-27",
-      "latest_detail_session": "2026-11-25",
+      "last_session": "2026-11-30",
+      "latest_detail_session": "2026-11-27",
       "live": {
         "adj_factor": 1.0,
         "at": "2026-11-30T21:00:00+00:00",
@@ -275,10 +275,10 @@
       },
       "record_last_session": "2026-11-30",
       "record_start": "2026-10-19",
-      "sessions": 30,
+      "sessions": 31,
       "slug": "rvb-blend-100k",
-      "stale": true,
-      "stale_since": "2026-11-27",
+      "stale": false,
+      "stale_since": null,
       "tagline_en": "Balanced across all three objectives, at $100k",
       "tagline_fr": "Équilibré sur les trois objectifs, à 100 k$"
     },
@@ -476,7 +476,7 @@
     }
   ],
   "chain": {
-    "entries": 221,
+    "entries": 222,
     "file": "CHAIN.jsonl"
   },
   "detail_lag_days": 0,
@@ -564,7 +564,7 @@
     }
   ],
   "min_sessions_for_annualised": 60,
-  "published_at": "2026-12-01T00:05:03+00:00",
+  "published_at": "2026-12-01T00:20:03+00:00",
   "publisher": "RVB Partners live track record",
   "schema": "rvb.track-record.index/1"
 }

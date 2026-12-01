@@ -1,0 +1,263 @@
+{
+  "book": "best_composite_100k",
+  "categories": [
+    {
+      "category": "mean_reversion",
+      "code": "MR",
+      "cost_basis": -493.36,
+      "label": "Mean reversion",
+      "market_value": -470.27,
+      "n_long": 1,
+      "n_positions": 2,
+      "n_short": 1,
+      "open_pnl": 23.09,
+      "open_pnl_pct": 0.0067287965702454875,
+      "partial": false,
+      "positions": [
+        {
+          "avg_price": 150.956923,
+          "cost_basis": -1962.439999,
+          "mark": 150.25,
+          "qty": -13.0,
+          "symbol": "CHTR"
+        },
+        {
+          "avg_price": 367.27,
+          "cost_basis": 1469.08,
+          "mark": 370.745,
+          "qty": 4.0,
+          "symbol": "WST"
+        }
+      ],
+      "unmarked": 0
+    },
+    {
+      "category": "seasonal",
+      "code": "SEA",
+      "cost_basis": 43433.31,
+      "label": "Seasonal",
+      "market_value": 43444.47,
+      "n_long": 9,
+      "n_positions": 9,
+      "n_short": 0,
+      "open_pnl": 11.16,
+      "open_pnl_pct": 0.00025694564906198007,
+      "partial": false,
+      "positions": [
+        {
+          "avg_price": 83.32262702285304,
+          "cost_basis": 5082.462127920818,
+          "mark": 80.37,
+          "qty": 60.99738221799994,
+          "symbol": "MOO"
+        },
+        {
+          "avg_price": 518.8980588681516,
+          "cost_basis": 16622.3642618913,
+          "mark": 507.57,
+          "qty": 32.03396886499999,
+          "symbol": "DIA"
+        },
+        {
+          "avg_price": 87.94246213964122,
+          "cost_basis": 12346.114315637877,
+          "mark": 91.19,
+          "qty": 140.38854513799998,
+          "symbol": "XLP"
+        },
+        {
+          "avg_price": 51.536,
+          "cost_basis": 38.74576769056,
+          "mark": 51.82,
+          "qty": 0.75181946,
+          "symbol": "XLB"
+        },
+        {
+          "avg_price": 180.60126509398597,
+          "cost_basis": 90.19803423250195,
+          "mark": 183.29,
+          "qty": 0.49943190700000006,
+          "symbol": "XLV"
+        },
+        {
+          "avg_price": 217.12240753791994,
+          "cost_basis": 5141.442557552743,
+          "mark": 220.55,
+          "qty": 23.679926065,
+          "symbol": "IBB"
+        },
+        {
+          "avg_price": 102.30345900006076,
+          "cost_basis": 4077.5407251673573,
+          "mark": 102.75,
+          "qty": 39.857310446999996,
+          "symbol": "XHB"
+        },
+        {
+          "avg_price": 668.632,
+          "cost_basis": 13.707474858431997,
+          "mark": 658.03,
+          "qty": 0.020500776,
+          "symbol": "QQQ"
+        },
+        {
+          "avg_price": 17.88,
+          "cost_basis": 20.734622728199998,
+          "mark": 16.09,
+          "qty": 1.159654515,
+          "symbol": "PALL"
+        }
+      ],
+      "unmarked": 0
+    }
+  ],
+  "fills": [
+    {
+      "price": 509.808,
+      "qty": -0.145791907,
+      "symbol": "DIA",
+      "ts": "2026-11-30T09:31:04.868898-05:00"
+    },
+    {
+      "price": 222.656,
+      "qty": -0.107771266,
+      "symbol": "IBB",
+      "ts": "2026-11-30T09:31:04.978424-05:00"
+    },
+    {
+      "price": 80.946,
+      "qty": -0.277609187,
+      "symbol": "MOO",
+      "ts": "2026-11-30T09:31:05.068230-05:00"
+    },
+    {
+      "price": 104.20399999999998,
+      "qty": -0.181397221,
+      "symbol": "XHB",
+      "ts": "2026-11-30T09:31:05.172455-05:00"
+    },
+    {
+      "price": 92.416,
+      "qty": -0.638931564,
+      "symbol": "XLP",
+      "ts": "2026-11-30T09:31:05.264001-05:00"
+    },
+    {
+      "price": 142.03,
+      "qty": 2.0,
+      "symbol": "TJX",
+      "ts": "2026-11-30T09:36:03.842235-05:00"
+    },
+    {
+      "price": 142.25999954545455,
+      "qty": 11.0,
+      "symbol": "TJX",
+      "ts": "2026-11-30T09:37:00.279770-05:00"
+    }
+  ],
+  "note": "Released only after the cycle executed. Quantities are as the desk recorded them. Holdings are grouped by strategy CATEGORY; individual strategy identities are not published. The grouping is the attributed model, not a broker statement.",
+  "orders": [
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 509.808,
+      "filled_qty": 0.145791907,
+      "qty": 0.145791907,
+      "side": "sell",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:04.867013133Z",
+      "symbol": "DIA"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 222.656,
+      "filled_qty": 0.107771266,
+      "qty": 0.107771266,
+      "side": "sell",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:04.958849183Z",
+      "symbol": "IBB"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 80.946,
+      "filled_qty": 0.277609187,
+      "qty": 0.277609187,
+      "side": "sell",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:05.066167627Z",
+      "symbol": "MOO"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 104.204,
+      "filled_qty": 0.181397221,
+      "qty": 0.181397221,
+      "side": "sell",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:05.166894667Z",
+      "symbol": "XHB"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 92.416,
+      "filled_qty": 0.638931564,
+      "qty": 0.638931564,
+      "side": "sell",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:05.261904876Z",
+      "symbol": "XLP"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": 142.224615,
+      "filled_qty": 13.0,
+      "qty": 13.0,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-11-30T14:31:05.605974276Z",
+      "symbol": "TJX"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 12.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-11-30T14:33:07.271452513Z",
+      "symbol": "J"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 13.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-11-30T14:33:07.420280707Z",
+      "symbol": "SJM"
+    },
+    {
+      "cycle_ts": "2026-11-27",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 57.0,
+      "side": "sell",
+      "status": "expired",
+      "submitted_at": "2026-11-30T14:33:07.570676712Z",
+      "symbol": "IP"
+    }
+  ],
+  "positions_as_of": "2026-11-30",
+  "positions_note": "Read at publication time, NOT at the close of session_date: these are the positions standing after any later session's open. The session key is the last cycle cleared for release under the detail lag; it is not the date these holdings were held on.",
+  "reconciliation": {
+    "account_invested": 43001.41,
+    "as_of_nav_session": "2026-11-30",
+    "comparable": true,
+    "note": "published holdings against the account's own invested balance (equity minus cash) on the latest NAV session. A non-zero residual means our position records and the broker's balance disagree; the NAV itself is the broker's figure and is unaffected",
+    "positions_market_value": 42974.2,
+    "unreconciled_usd": -27.21
+  },
+  "released_under_lag_days": 0,
+  "session_date": "2026-11-27"
+}
