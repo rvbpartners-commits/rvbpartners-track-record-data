@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "benchmark_cum": [
     {
       "cash": 0.0,
@@ -155,6 +155,11 @@
       "cash": 0.00505943979779655,
       "date": "2026-11-30",
       "spy": -0.040879823406499205
+    },
+    {
+      "cash": 0.005229635180710401,
+      "date": "2026-12-01",
+      "spy": -0.031670236527867934
     }
   ],
   "book": "best_mdd",
@@ -279,6 +284,10 @@
     {
       "date": "2026-11-30",
       "return": 0.0009636481241592776
+    },
+    {
+      "date": "2026-12-01",
+      "return": 0.0014131729353437095
     }
   ],
   "distribution": {
@@ -329,7 +338,7 @@
         "to": 0.0005641433927867645
       },
       {
-        "count": 3,
+        "count": 4,
         "from": 0.0005641433927867645,
         "to": 0.002307651407267002
       },
@@ -484,6 +493,10 @@
     {
       "date": "2026-11-30",
       "drawdown": -0.009299346046025891
+    },
+    {
+      "date": "2026-12-01",
+      "drawdown": -0.00789931469483085
     }
   ],
   "drawdown_consistent_with_metrics": true,
@@ -492,7 +505,7 @@
       "depth": -0.031096414880472767,
       "ongoing": true,
       "recovered": null,
-      "sessions": 22,
+      "sessions": 23,
       "start": "2026-10-29",
       "trough": "2026-11-20"
     },
@@ -533,18 +546,27 @@
       "sessions": 20,
       "sessions_possible": 21,
       "year": 2026
+    },
+    {
+      "month": 12,
+      "partial": true,
+      "partial_reason": "record ends mid-month",
+      "return": 0.0014131729353437095,
+      "sessions": 1,
+      "sessions_possible": 23,
+      "year": 2026
     }
   ],
-  "published_at": "2026-12-01T23:25:03+00:00",
+  "published_at": "2026-12-01T23:40:03+00:00",
   "quantiles": [
     {
       "horizon": "Daily",
       "max": 0.011025191479668184,
-      "median": 0.00024931292664770455,
+      "median": 0.0005638387891195862,
       "min": -0.015127428737535364,
-      "n": 30,
-      "q25": -0.0025547480246784493,
-      "q75": 0.0051614368895478435
+      "n": 31,
+      "q25": -0.0024976910239865036,
+      "q75": 0.004784438049894257
     },
     {
       "horizon": "Weekly",
@@ -561,7 +583,7 @@
   "rolling_sharpe": {},
   "rolling_sortino": {},
   "rolling_volatility": {},
-  "sessions": 30,
+  "sessions": 31,
   "summary": {},
-  "withheld_note": "Rolling statistics and the annualised summary need at least 60 sessions; this book has 30."
+  "withheld_note": "Rolling statistics and the annualised summary need at least 60 sessions; this book has 31."
 }
