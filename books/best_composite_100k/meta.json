@@ -41,9 +41,9 @@
       "weight": 0.81868
     }
   ],
-  "chain_head": "3db1d08d627bb47d1dbf480edec082d1b47ac9a74b36651ffc59a808907fd1cb",
+  "chain_head": "f5a2aabbaf6a2b3acb312ec5ba648ef3ccfbdeed59ea64407078d610b817ab9c",
   "currency": "USD",
-  "desk_manifest_hash": "253316c24c1a0d09d2724eab47f5a41f5f6dadbd79e2febbf1a95ee3d3b4c85e",
+  "desk_manifest_hash": "c7b929e3901ebca2e963336c3fda9d0c55a81a898c77616abe6e40da9afa5fff",
   "detail_lag_days": 0,
   "detail_sessions": [
     "2026-10-16",
@@ -74,7 +74,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "inception": "2026-10-16",
   "inception_anchored_to_funded_capital": false,
@@ -84,8 +85,8 @@
   "intraday_pre_trading_sessions": [],
   "intraday_resolution": "5 minutes (broker equity)",
   "intraday_sessions_rejected": [],
-  "last_session": "2026-11-30",
-  "latest_detail_session": "2026-11-27",
+  "last_session": "2026-12-01",
+  "latest_detail_session": "2026-11-30",
   "live": {
     "adj_factor": 1.0,
     "at": "2026-12-01T21:00:00+00:00",
@@ -102,7 +103,7 @@
     "note": "The source portfolio contained member(s) this book cannot trade (no venue); surviving weights were renormalised pro-rata. The source dossier's metrics include the dropped leg(s); this record measures the book as traded.",
     "source_portfolio_differs": true
   },
-  "published_at": "2026-12-02T00:05:03+00:00",
+  "published_at": "2026-12-02T00:20:03+00:00",
   "record_base_session": "2026-10-16",
   "record_start": "2026-10-19",
   "record_start_anchored": true,
@@ -110,5 +111,5 @@
     "label": "16:00 America/New_York",
     "note": "the desk marks after the close, so a session appears on the curve once it has closed and been marked"
   },
-  "sessions": 31
+  "sessions": 32
 }
