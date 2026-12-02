@@ -1,0 +1,589 @@
+{
+  "book": "best_cagr_100k",
+  "categories": [
+    {
+      "category": "mean_reversion",
+      "code": "MR",
+      "cost_basis": 8930.18,
+      "label": "Mean reversion",
+      "market_value": 9161.04,
+      "n_long": 4,
+      "n_positions": 5,
+      "n_short": 1,
+      "open_pnl": 230.86,
+      "open_pnl_pct": 0.014014141620167349,
+      "partial": false,
+      "positions": [
+        {
+          "avg_price": 150.8636,
+          "cost_basis": -3771.5899999999997,
+          "mark": 146.89,
+          "qty": -25.0,
+          "symbol": "CHTR"
+        },
+        {
+          "avg_price": 367.27,
+          "cost_basis": 6243.59,
+          "mark": 369.51,
+          "qty": 17.0,
+          "symbol": "WST"
+        },
+        {
+          "avg_price": 107.40033898305084,
+          "cost_basis": 6336.62,
+          "mark": 108.98,
+          "qty": 59.0,
+          "symbol": "EBAY"
+        },
+        {
+          "avg_price": 14.32,
+          "cost_basis": 57.28,
+          "mark": 14.39,
+          "qty": 4.0,
+          "symbol": "CAG"
+        },
+        {
+          "avg_price": 32.14,
+          "cost_basis": 64.28,
+          "mark": 32.12,
+          "qty": 2.0,
+          "symbol": "CSGP"
+        }
+      ],
+      "unmarked": 0
+    },
+    {
+      "category": "momentum",
+      "code": "MOM",
+      "cost_basis": 18969.81,
+      "label": "Momentum",
+      "market_value": 18815.32,
+      "n_long": 7,
+      "n_positions": 7,
+      "n_short": 0,
+      "open_pnl": -154.49,
+      "open_pnl_pct": -0.008143992181253,
+      "partial": false,
+      "positions": [
+        {
+          "avg_price": 20.461789,
+          "cost_basis": 2001.8824068807003,
+          "mark": 20.32,
+          "qty": 97.835160302,
+          "symbol": "DOC"
+        },
+        {
+          "avg_price": 26.578551,
+          "cost_basis": 2349.6128136655675,
+          "mark": 25.79,
+          "qty": 88.402592514,
+          "symbol": "BAX"
+        },
+        {
+          "avg_price": 25.1,
+          "cost_basis": 1979.3835205467,
+          "mark": 25.46,
+          "qty": 78.859901217,
+          "symbol": "HST"
+        },
+        {
+          "avg_price": 29.949999999999996,
+          "cost_basis": 2171.1356131541497,
+          "mark": 30.45,
+          "qty": 72.492007117,
+          "symbol": "GEN"
+        },
+        {
+          "avg_price": 20.284891,
+          "cost_basis": 3531.0203100871713,
+          "mark": 19.43,
+          "qty": 174.071446087,
+          "symbol": "VTRS"
+        },
+        {
+          "avg_price": 34.963932,
+          "cost_basis": 1959.198147249962,
+          "mark": 35.03,
+          "qty": 56.034834619,
+          "symbol": "BEN"
+        },
+        {
+          "avg_price": 72.86,
+          "cost_basis": 4977.579113779219,
+          "mark": 73.0,
+          "qty": 68.317034227,
+          "symbol": "TECH"
+        }
+      ],
+      "unmarked": 0
+    },
+    {
+      "category": "seasonal",
+      "code": "SEA",
+      "cost_basis": 31193.29,
+      "label": "Seasonal",
+      "market_value": 31126.74,
+      "n_long": 9,
+      "n_positions": 9,
+      "n_short": 0,
+      "open_pnl": -66.55,
+      "open_pnl_pct": -0.0021334718517519173,
+      "partial": false,
+      "positions": [
+        {
+          "avg_price": 83.218861113787,
+          "cost_basis": 3644.242421861362,
+          "mark": 80.47,
+          "qty": 43.791063385000044,
+          "symbol": "MOO"
+        },
+        {
+          "avg_price": 518.8006149815861,
+          "cost_basis": 11931.238461450037,
+          "mark": 509.23,
+          "qty": 22.997733844,
+          "symbol": "DIA"
+        },
+        {
+          "avg_price": 88.02006565304458,
+          "cost_basis": 8871.307966219332,
+          "mark": 90.525,
+          "qty": 100.78733639200003,
+          "symbol": "XLP"
+        },
+        {
+          "avg_price": 51.536,
+          "cost_basis": 27.68829036872,
+          "mark": 51.69,
+          "qty": 0.537261145,
+          "symbol": "XLB"
+        },
+        {
+          "avg_price": 180.50918546290868,
+          "cost_basis": 64.59771531928587,
+          "mark": 180.8,
+          "qty": 0.357863868,
+          "symbol": "XLV"
+        },
+        {
+          "avg_price": 217.44995202839925,
+          "cost_basis": 3696.6978297766555,
+          "mark": 219.49,
+          "qty": 17.000223708,
+          "symbol": "IBB"
+        },
+        {
+          "avg_price": 102.50366731387206,
+          "cost_basis": 2933.064997845764,
+          "mark": 102.08,
+          "qty": 28.614244492,
+          "symbol": "XHB"
+        },
+        {
+          "avg_price": 17.872,
+          "cost_basis": 14.716287915904,
+          "mark": 16.29,
+          "qty": 0.823427032,
+          "symbol": "PALL"
+        },
+        {
+          "avg_price": 668.63,
+          "cost_basis": 9.7331332429,
+          "mark": 670.16,
+          "qty": 0.01455683,
+          "symbol": "QQQ"
+        }
+      ],
+      "unmarked": 0
+    }
+  ],
+  "fills": [
+    {
+      "price": 509.128,
+      "qty": 0.142554761,
+      "symbol": "DIA",
+      "ts": "2026-12-01T09:31:06.180720-05:00"
+    },
+    {
+      "price": 221.384,
+      "qty": 0.105378328,
+      "symbol": "IBB",
+      "ts": "2026-12-01T09:31:06.608106-05:00"
+    },
+    {
+      "price": 81.04,
+      "qty": 0.271445194,
+      "symbol": "MOO",
+      "ts": "2026-12-01T09:31:06.704829-05:00"
+    },
+    {
+      "price": 102.29399999999998,
+      "qty": 0.177369503,
+      "symbol": "XHB",
+      "ts": "2026-12-01T09:31:07.001026-05:00"
+    },
+    {
+      "price": 91.286,
+      "qty": 0.624744808,
+      "symbol": "XLP",
+      "ts": "2026-12-01T09:31:07.110148-05:00"
+    },
+    {
+      "price": 20.46,
+      "qty": 92.0,
+      "symbol": "DOC",
+      "ts": "2026-12-01T09:33:14.163158-05:00"
+    },
+    {
+      "price": 26.58,
+      "qty": 82.0,
+      "symbol": "BAX",
+      "ts": "2026-12-01T09:33:30.650770-05:00"
+    },
+    {
+      "price": 25.1,
+      "qty": 78.859901217,
+      "symbol": "HST",
+      "ts": "2026-12-01T09:33:29.756246-05:00"
+    },
+    {
+      "price": 29.949999999999996,
+      "qty": 72.492007117,
+      "symbol": "GEN",
+      "ts": "2026-12-01T09:33:41.347814-05:00"
+    },
+    {
+      "price": 20.28,
+      "qty": 7.0,
+      "symbol": "VTRS",
+      "ts": "2026-12-01T09:33:51.041867-05:00"
+    },
+    {
+      "price": 34.96,
+      "qty": 34.0,
+      "symbol": "BEN",
+      "ts": "2026-12-01T09:34:11.472038-05:00"
+    },
+    {
+      "price": 72.86,
+      "qty": 68.317034227,
+      "symbol": "TECH",
+      "ts": "2026-12-01T09:34:21.582737-05:00"
+    },
+    {
+      "price": 20.48999525166772,
+      "qty": 5.835160302,
+      "symbol": "DOC",
+      "ts": "2026-12-01T09:34:39.377835-05:00"
+    },
+    {
+      "price": 26.55999320489747,
+      "qty": 6.402592514,
+      "symbol": "BAX",
+      "ts": "2026-12-01T09:34:49.074317-05:00"
+    },
+    {
+      "price": 20.249999719298245,
+      "qty": 57.0,
+      "symbol": "VTRS",
+      "ts": "2026-12-01T09:35:02.962605-05:00"
+    },
+    {
+      "price": 34.96999912064381,
+      "qty": 22.034834619,
+      "symbol": "BEN",
+      "ts": "2026-12-01T09:35:17.079428-05:00"
+    },
+    {
+      "price": 20.310000444444444,
+      "qty": 36.0,
+      "symbol": "VTRS",
+      "ts": "2026-12-01T09:35:58.803808-05:00"
+    },
+    {
+      "price": 20.29999938601268,
+      "qty": 74.071446087,
+      "symbol": "VTRS",
+      "ts": "2026-12-01T09:36:40.912856-05:00"
+    },
+    {
+      "price": 107.38,
+      "qty": 47.0,
+      "symbol": "EBAY",
+      "ts": "2026-12-01T09:50:35.513531-05:00"
+    },
+    {
+      "price": 107.48,
+      "qty": 12.0,
+      "symbol": "EBAY",
+      "ts": "2026-12-01T10:01:22.180003-05:00"
+    },
+    {
+      "price": 14.32,
+      "qty": 4.0,
+      "symbol": "CAG",
+      "ts": "2026-12-01T10:24:12.934323-05:00"
+    },
+    {
+      "price": 32.14,
+      "qty": 2.0,
+      "symbol": "CSGP",
+      "ts": "2026-12-01T12:55:40.796288-05:00"
+    }
+  ],
+  "note": "Released only after the cycle executed. Quantities are as the desk recorded them. Holdings are grouped by strategy CATEGORY; individual strategy identities are not published. The grouping is the attributed model, not a broker statement.",
+  "orders": [
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 26.578551,
+      "filled_qty": 88.402592514,
+      "qty": 88.402592514,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:05.978843058Z",
+      "symbol": "BAX"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 34.963932,
+      "filled_qty": 56.034834619,
+      "qty": 56.034834619,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.081315604Z",
+      "symbol": "BEN"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 509.128,
+      "filled_qty": 0.142554761,
+      "qty": 0.142554761,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.177630086Z",
+      "symbol": "DIA"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 20.461789,
+      "filled_qty": 97.835160302,
+      "qty": 97.835160302,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.274095454Z",
+      "symbol": "DOC"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 29.95,
+      "filled_qty": 72.492007117,
+      "qty": 72.492007117,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.419653927Z",
+      "symbol": "GEN"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 25.1,
+      "filled_qty": 78.859901217,
+      "qty": 78.859901217,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.510598407Z",
+      "symbol": "HST"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 221.384,
+      "filled_qty": 0.105378328,
+      "qty": 0.105378328,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.605051347Z",
+      "symbol": "IBB"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 81.04,
+      "filled_qty": 0.271445194,
+      "qty": 0.271445194,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.697403097Z",
+      "symbol": "MOO"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 72.86,
+      "filled_qty": 68.317034227,
+      "qty": 68.317034227,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.802184555Z",
+      "symbol": "TECH"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 20.284891,
+      "filled_qty": 174.071446087,
+      "qty": 174.071446087,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.89640667Z",
+      "symbol": "VTRS"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 102.294,
+      "filled_qty": 0.177369503,
+      "qty": 0.177369503,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:06.997193629Z",
+      "symbol": "XHB"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 91.286,
+      "filled_qty": 0.624744808,
+      "qty": 0.624744808,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:31:07.105980503Z",
+      "symbol": "XLP"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 32.14,
+      "filled_qty": 2.0,
+      "qty": 2.0,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:33:08.403650897Z",
+      "symbol": "CSGP"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 1.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:08.618636554Z",
+      "symbol": "FISV"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 2.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:08.858856019Z",
+      "symbol": "GEN"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 14.32,
+      "filled_qty": 4.0,
+      "qty": 4.0,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T14:33:09.057447194Z",
+      "symbol": "CAG"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 107.38,
+      "filled_qty": 47.0,
+      "qty": 59.0,
+      "side": "buy",
+      "status": "canceled",
+      "submitted_at": "2026-12-01T14:33:09.344151502Z",
+      "symbol": "EBAY"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 44.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:09.568274752Z",
+      "symbol": "J"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 2.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:09.797471609Z",
+      "symbol": "QCOM"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 16.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:10.027431259Z",
+      "symbol": "HPQ"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 2.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:10.265451507Z",
+      "symbol": "CDW"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 8.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:10.485493316Z",
+      "symbol": "FISV"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": null,
+      "filled_qty": 0.0,
+      "qty": 19.0,
+      "side": "buy",
+      "status": "expired",
+      "submitted_at": "2026-12-01T14:33:10.769006059Z",
+      "symbol": "KHC"
+    },
+    {
+      "cycle_ts": "2026-11-30",
+      "filled_avg_price": 107.48,
+      "filled_qty": 12.0,
+      "qty": 12.0,
+      "side": "buy",
+      "status": "filled",
+      "submitted_at": "2026-12-01T15:01:20.902932788Z",
+      "symbol": "EBAY"
+    }
+  ],
+  "positions_as_of": "2026-12-01",
+  "positions_note": "Read at publication time, NOT at the close of session_date: these are the positions standing after any later session's open. The session key is the last cycle cleared for release under the detail lag; it is not the date these holdings were held on.",
+  "reconciliation": {
+    "account_invested": 59118.3,
+    "as_of_nav_session": "2026-12-01",
+    "comparable": true,
+    "note": "published holdings against the account's own invested balance (equity minus cash) on the latest NAV session. A non-zero residual means our position records and the broker's balance disagree; the NAV itself is the broker's figure and is unaffected",
+    "positions_market_value": 59103.1,
+    "unreconciled_usd": -15.2
+  },
+  "released_under_lag_days": 0,
+  "session_date": "2026-11-30"
+}
